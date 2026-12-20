@@ -1,0 +1,77 @@
+<article class="slide cover" id="cover" data-deck="presenter-example">
+  <h1>발표 제목
+    <span class="cover-subtitle">
+      <span>발표의 첫 질문</span>
+      <span>그림과 표로 보여 줄 근거</span>
+      <span>마지막에 전달할 메시지</span>
+    </span>
+  </h1>
+  <p class="cover-event">발표 행사명</p>
+  <p class="cover-speaker">발표자 이름</p>
+  <p class="cover-schedule">발표 날짜 및 시각</p>
+  <template data-notes>발표의 첫 질문을 한 문장으로 소개합니다.</template>
+</article>
+
+<article class="slide" id="layout">
+  <p class="slide-kicker">발표 구성</p>
+  <h2>핵심 메시지와 근거</h2>
+  <p class="slide-lead">왼쪽에 메시지, 오른쪽에 비교표</p>
+  <div class="slide-body">
+    <div class="columns">
+      <section class="card">
+        <h3>핵심 메시지</h3>
+        <ul>
+          <li>질문 한 가지</li>
+          <li data-reveal="1">가장 중요한 비교 한 가지</li>
+          <li data-reveal="2">청중이 기억할 문구 한 가지</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>근거 요약</h3>
+        <table class="slide-table">
+          <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">대상</th><td>비교하는 두 군</td></tr>
+            <tr><th scope="row">결과</th><td>측정 시점과 단위를 함께 표기</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <p class="callout" data-reveal="2">그림 해석에 필요한 정보만 본문에 제시</p>
+  </div>
+  <p class="slide-source">표 아래에 출처 또는 자료 설명</p>
+  <template data-notes>오른쪽 표는 예시입니다. 클릭하거나 오른쪽 화살표를 누르면 왼쪽의 다음 항목이 표시됩니다.</template>
+</article>
+
+<article class="slide" id="figure">
+  <p class="slide-kicker">근거 그림</p>
+  <h2>한 그림에서 두 결과 비교</h2>
+  <div class="slide-body">
+    <div class="slide-states">
+      <section data-state="결과 A" class="columns equal-height">
+        <figure class="figure">
+          <img src="example-chart.png" alt="예시 점수. A는 48, B는 72">
+          <p class="annotation"><span>A 점수 48</span></p>
+          <figcaption>그림 설명 예시. A와 B의 점수 비교</figcaption>
+        </figure>
+        <div class="card">
+          <h3>결과 A</h3>
+          <p>첫 번째 비교군의 점수 <mark>48</mark></p>
+        </div>
+      </section>
+      <section data-state="결과 B" class="columns equal-height">
+        <figure class="figure">
+          <img src="example-chart.png" alt="예시 점수. A는 48, B는 72">
+          <p class="annotation"><span>B 점수 72</span></p>
+          <figcaption>그림 설명 예시. A와 B의 점수 비교</figcaption>
+        </figure>
+        <div class="card">
+          <h3>결과 B</h3>
+          <p>두 번째 비교군의 점수 <mark>72</mark></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <p class="slide-source">설명용 가상 데이터</p>
+  <template data-notes>먼저 A를 설명하고 클릭하여 B로 이동합니다. PDF에는 A와 B가 각각 한 페이지로 출력됩니다.</template>
+</article>

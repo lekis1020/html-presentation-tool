@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML 발표 도구</title>
+<style>
+/* FONTS */
+/* THEME */
+</style>
+</head>
+<body>
+<main id="viewport" aria-label="발표 화면">
+  <div id="screen">
+    <div id="slides">
+<!-- DECK -->
+    </div>
+    <aside id="notes" aria-label="발표자 메모" hidden></aside>
+    <nav id="toolbar" aria-label="발표 조작">
+      <div class="toolbar-group">
+        <button id="previous" aria-label="이전">←</button>
+        <span id="position" aria-live="polite"></span>
+        <button id="next" aria-label="다음">→</button>
+        <button id="overview-open">목차</button>
+      </div>
+      <div class="toolbar-group">
+        <button id="timer" aria-label="발표 타이머 시작 또는 일시정지" aria-pressed="false">00:00</button>
+        <button id="timer-reset" aria-label="타이머 초기화" title="타이머 초기화">↺</button>
+        <button id="notes-toggle" aria-pressed="false">메모</button>
+        <button id="theme" title="Academic Navy / Warm Charcoal">Mode A</button>
+        <button id="fullscreen">전체 화면</button>
+        <button id="print">PDF</button>
+      </div>
+    </nav>
+  </div>
+</main>
+<dialog id="overview" aria-labelledby="overview-title">
+  <header>
+    <h2 id="overview-title">슬라이드 목차</h2>
+    <button id="overview-close">닫기</button>
+  </header>
+  <ol id="overview-list"></ol>
+  <footer>
+    <button id="reset-order">기본 순서</button>
+  </footer>
+</dialog>
+<dialog id="figure-view" aria-label="그림 확대">
+  <header><button id="figure-close">닫기</button></header>
+  <img id="figure-image" alt="">
+</dialog>
+<div id="print-slides" aria-hidden="true"></div>
+<noscript>발표 기능을 사용하려면 브라우저에서 JavaScript를 켜 주세요.</noscript>
+<script>
+/* RUNTIME */
+</script>
+</body>
+</html>
