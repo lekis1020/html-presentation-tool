@@ -63,3 +63,11 @@ python3 build.py ../my-talk/deck.html dist/my-talk.html
 - 색상과 배치를 바꾸려면 [테마 CSS](src/theme.css)를 수정하고 다시 빌드합니다. 내장 글꼴의 저작권과 라이선스는 [글꼴 파일](src/fonts.css)에 있습니다.
 - 직접 만든 조작형 그림은 신뢰하는 로컬 HTML 원고에 넣습니다. 그림에 `data-interactive`를 지정하면 그림 안의 클릭과 키 입력으로 슬라이드가 넘어가지 않습니다. `presentation:change` 이벤트로 현재 슬라이드와 탭 상태를 확인할 수 있습니다.
 - 조작형 그림의 PDF 대체 이미지를 지정하려면 화면용 요소에 `data-print-hide`, 인쇄용 요소에 `data-print-only hidden`을 사용합니다.
+
+## 개발 계획
+
+강의 계획서로 발표 자료를 만드는 스킬, 교체 가능한 테마, 영상 내장, 인터랙티브 슬라이드, PPTX 변환을 준비하고 있습니다. 아직 제공하지 않는 기능이며, 자세한 내용은 [고도화 계획서](docs/enhancement-plan.md)에 있습니다.
+
+## 라이선스
+
+코드는 [MIT 라이선스](LICENSE)로 배포합니다. 내장 글꼴에는 [글꼴 파일](src/fonts.css)에 적힌 SIL Open Font License 1.1이 적용됩니다.
